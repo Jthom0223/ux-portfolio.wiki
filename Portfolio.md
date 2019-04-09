@@ -21,4 +21,12 @@ What is this? Why does this exist? Who are you? Bio content.
 * Type, color, etc.
 * Don't design by Google.
 
-## Case Study
+## Projects??
+
+* IGN Heuristic evaluation
+* EWUx
+* INN Connection
+* Dashboard
+* Pub Audit
+* Toy/Game
+* PNW Alerts
