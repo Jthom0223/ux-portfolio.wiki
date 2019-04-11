@@ -27,7 +27,6 @@ What is this? Why does this exist? Who are you? Bio content.
 * EWUx
 * INN Connection
 * Dashboard
-* Pub Audit
 * Toy/Game
 * PNW Alerts
 * Itron Work
